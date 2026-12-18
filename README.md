@@ -4,8 +4,6 @@
 
 Master’s in Data Science — Eastern University (completed).
 
-[My portfolio website](https://leila-are-data-science-portfolio.readyislet5.chatgpt.site/)
-
 ## Project case studies
 
 | Notebook | Methods | Synthetic example result |
